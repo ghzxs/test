@@ -1,6 +1,8 @@
 name: sing-box global proxy
 
-on: [push]
+on: 
+   push:
+   workflow_dispatch:
 
 jobs:
   build:
