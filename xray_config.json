@@ -38,14 +38,14 @@
         "network": "ws",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "wpg.zxs.us.kg",
+          "serverName": "pg.zxs.us.kg",
           "fingerprint": "random",
           "allowInsecure": false
         },
         "wsSettings": {
           "path": "/?ed=2560",
           "headers": {
-            "Host": "wpg.zxs.us.kg"
+            "Host": "pg.zxs.us.kg"
           }
         }
       }
